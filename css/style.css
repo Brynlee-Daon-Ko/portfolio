@@ -227,5 +227,10 @@ a{color:inherit}a:hover{opacity:.85}
 /* A card left alone on the last row keeps the two-column card width instead of stretching
    across the whole grid (two columns need ~1124px of viewport; below that every card is full width). */
 @media (min-width: 1124px) {
-  .proj-grid > .deal:last-of-type:nth-of-type(odd) { flex: 0 1 calc(50% - 18px - 42px) !important; } /* 42px = card padding + border */
+  .proj-grid > .deal:not(.deal-wide):last-of-type:nth-of-type(odd) { flex: 0 1 calc(50% - 18px - 42px) !important; } /* 42px = card padding + border */
 }
+
+/* Wide project card (full row): video and text side by side, stacking on narrow screens */
+.deal-wide { flex: 1 1 100% !important; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
+.deal-wide > .slot { flex: 1 1 440px; min-width: 0; }
+.deal-wide > div:last-child { flex: 1 1 380px; min-width: 0; }
