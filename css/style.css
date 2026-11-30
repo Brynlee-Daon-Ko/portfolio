@@ -163,7 +163,7 @@ a{color:inherit}a:hover{opacity:.85}
 .fx .ltr:nth-child(3n){animation-name:scatterC}
 @keyframes scatterA{to{translate:0 -70px;rotate:-14deg}}
 @keyframes scatterB{to{translate:0 -120px;rotate:12deg}}
-@keyframes scatterC{to{translate:0 -35px;rotate:22deg}}
+@keyframes scatterC{to{translate:0 -95px;rotate:22deg}}
 .fx .sway{animation:sway linear both;animation-timeline:scroll(root);animation-range:0 90vh}
 @keyframes sway{0%{rotate:0deg}30%{rotate:-7deg}60%{rotate:4deg}100%{rotate:-2deg}}
 .fx .marq{animation:marq linear both;animation-timeline:view()}
