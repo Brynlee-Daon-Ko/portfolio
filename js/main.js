@@ -157,13 +157,13 @@
       moreBtn.parentNode.hidden = false;
       moreBtn.addEventListener('click', function () {
         var open = moreBtn.getAttribute('aria-expanded') !== 'true';
+        // Collapsing removes cards above the button, so the page would jump. Keep the
+        // button pinned at the same spot on screen with one instant scroll instead.
+        var before = moreBtn.getBoundingClientRect().top;
         setOpen(open);
-        // After collapsing, the button may now be far above the viewport; bring it back.
         if (!open) {
-          var r = moreBtn.getBoundingClientRect();
-          if (r.top < 0 || r.bottom > window.innerHeight) {
-            moreBtn.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
-          }
+          var shift = moreBtn.getBoundingClientRect().top - before;
+          if (shift) window.scrollTo({ top: window.scrollY + shift, behavior: 'instant' });
         }
       });
     }
