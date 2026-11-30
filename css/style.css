@@ -213,3 +213,19 @@ a{color:inherit}a:hover{opacity:.85}
 .cs-r{width:clamp(44px,12vw,76px);height:clamp(44px,12vw,76px)}
 @media (max-width: 640px){.contact-spark{top:18px !important}}
 @media (max-width: 640px){.tour-line{font-size:clamp(28px,8vw,38px) !important}}
+
+/* "Show more projects" toggle under the project grid (wired up in js/main.js) */
+.more-wrap { display: flex; justify-content: center; margin-top: 52px; }
+.more-wrap[hidden] { display: none; }
+.more-btn svg { transition: transform .2s ease; }
+.more-btn.open svg { transform: rotate(180deg); }
+.more-btn:focus-visible { outline: 3px solid var(--pop); outline-offset: 4px; }
+
+/* Work subsections ("01 Code & engineering", "02 UX & design") */
+.sub-head { flex-wrap: wrap; row-gap: 10px; }
+@media (max-width: 560px) { .sub-head h3 { white-space: normal !important; } .sub-head .sub-note { font-size: 22px !important; } }
+/* A card left alone on the last row keeps the two-column card width instead of stretching
+   across the whole grid (two columns need ~1124px of viewport; below that every card is full width). */
+@media (min-width: 1124px) {
+  .proj-grid > .deal:last-of-type:nth-of-type(odd) { flex: 0 1 calc(50% - 18px - 42px) !important; } /* 42px = card padding + border */
+}

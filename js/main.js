@@ -137,4 +137,35 @@
   document.querySelectorAll('.slot[data-slot]').forEach(function (slot) {
     tryVideos(slot, slot.getAttribute('data-slot'));
   });
+
+  /* ---------- "Show more projects" ----------
+     Cards marked data-more stay visible without JavaScript; with it, they start hidden
+     and the button below the grid toggles them. */
+  var grid = document.getElementById('project-grid');
+  var moreBtn = document.querySelector('.more-btn');
+  if (grid && moreBtn) {
+    var extra = grid.querySelectorAll('[data-more]');
+    var moreLabel = moreBtn.querySelector('.more-label');
+    var setOpen = function (open) {
+      extra.forEach(function (card) { card.hidden = !open; });
+      moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      moreBtn.classList.toggle('open', open);
+      moreLabel.textContent = open ? 'Show fewer projects' : 'Show more projects (' + extra.length + ')';
+    };
+    if (extra.length) {
+      setOpen(false);
+      moreBtn.parentNode.hidden = false;
+      moreBtn.addEventListener('click', function () {
+        var open = moreBtn.getAttribute('aria-expanded') !== 'true';
+        setOpen(open);
+        // After collapsing, the button may now be far above the viewport; bring it back.
+        if (!open) {
+          var r = moreBtn.getBoundingClientRect();
+          if (r.top < 0 || r.bottom > window.innerHeight) {
+            moreBtn.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
+          }
+        }
+      });
+    }
+  }
 })();
