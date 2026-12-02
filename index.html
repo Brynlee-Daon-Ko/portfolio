@@ -147,8 +147,8 @@
 <div style="flex: 1 1 480px; min-width: 0; padding: clamp(28px, 4.5vw, 42px) clamp(22px, 5vw, 48px); display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; justify-content: center">
 <figure style="margin: 0; position: relative; width: 210px; padding: 12px 12px 50px; background-color: var(--card); border: 2px solid var(--deep); transform: rotate(-5deg); box-shadow: 6px 6px 0 var(--deep)">
 <div style="position: absolute; top: -14px; left: 70px; width: 96px; height: 28px; background-color: var(--soft); opacity: 0.9; transform: rotate(4deg); border: 1px solid var(--deep)"></div>
-<div class="slot" data-slot="candid" data-alt="Brynlee at work" style="position: relative; overflow: hidden; height: 170px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 12px"><span class="slot-label">[ candid photo ]</span></div>
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-family: 'Nanum Pen Script', cursive; font-size: 28px">me, mid-debug</figcaption>
+<div class="slot" data-slot="candid" data-src="candid.webp" data-alt="An iced matcha next to my laptop with Django code open in VS Code" style="position: relative; overflow: hidden; height: 170px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 12px"><span class="slot-label">[ candid photo ]</span></div>
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-family: 'Nanum Pen Script', cursive; font-size: 28px">always with matcha</figcaption>
 </figure>
 <div style="flex: 1 1 280px; min-width: 0; background-color: var(--card); border: 2.5px solid var(--deep); border-radius: 10px; overflow: hidden; font-family: 'Space Mono', monospace; font-size: 13px; line-height: 1.5; box-shadow: 6px 6px 0 var(--deep)">
 <div style="display: flex; align-items: center; gap: 8px; padding: 8px 12px; background-color: var(--soft); border-bottom: 2.5px solid var(--deep)">
@@ -461,11 +461,13 @@
 <h4 style="margin: 0; font-family: 'Bagel Fat One', sans-serif; font-weight: 400; font-size: 27px">Chat Server</h4>
 <span style="font-family: 'Space Mono', monospace; font-size: 13px">Mar 2025</span>
 </div>
-<p style="margin: 10px 0 16px; font-size: 16px; line-height: 1.55">A real-time chat server where many clients connect at once, pick a name and talk to each other live.</p>
+<p style="margin: 10px 0 16px; font-size: 16px; line-height: 1.55">A real-time chat server in C# with a Blazor interface. Many clients can connect at the same time: the first thing each person types becomes their name, and from then on every message shows up live for everyone connected. I kept the C# model separate from the Blazor view, so the server logic and the interface stay independent. In the demo, two clients (Brynlee and Hailey) join and chat with each other live.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">C#</span>
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Blazor</span>
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Sockets</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Networking</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">MVC</span>
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--deep); color: var(--card); border: 1.5px solid var(--deep)">Built by hand, almost no AI</span>
 </div>
 </div>
