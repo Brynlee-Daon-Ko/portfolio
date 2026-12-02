@@ -263,11 +263,13 @@ a{color:inherit}a:hover{opacity:.85}
   .pol-b { margin: 18px 0 0 96px !important; }
 }
 @media (max-width: 560px) {
-  .pinboard { gap: 16px !important; }
-  .pol-a { width: 128px !important; padding: 9px 9px 38px !important; }
-  .pol-a .slot { height: 106px !important; }
+  .pinboard { gap: 22px !important; }
+  .pol-a { width: 122px !important; padding: 9px 9px 38px !important; }
+  .pol-a .slot { height: 157px !important; }
   .pol-a figcaption { font-size: 19px !important; bottom: 8px !important; }
   .pol-b { width: 108px !important; padding: 8px 8px 32px !important; }
   .pol-b .slot { height: 84px !important; }
   .pol-b figcaption { font-size: 15px !important; bottom: 7px !important; }
 }
+/* Tape strips sit on top of the photos */
+.pol-a > div:first-child, .pol-b > div:first-child { z-index: 5; }
