@@ -74,7 +74,7 @@
   var videoObserver = 'IntersectionObserver' in window && !reduceMotion
     ? new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
-          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () { e.target.controls = true; }); }
           else e.target.pause();
         });
       }, { threshold: 0.25 })
@@ -103,7 +103,12 @@
     (function tryNext() {
       if (i >= exts.length) { if (exts === VIDEO_EXTENSIONS) tryImages(slot, name); return; }
       var v = document.createElement('video');
+      // iOS Safari only autoplays when muted/playsinline are real attributes, not just properties
       v.muted = true;
+      v.defaultMuted = true;
+      v.setAttribute('muted', '');
+      v.setAttribute('playsinline', '');
+      v.setAttribute('webkit-playsinline', '');
       v.loop = true;
       v.playsInline = true;
       v.preload = 'metadata';
@@ -160,7 +165,7 @@
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
         v.src = 'assets/images/' + btn.getAttribute('data-video');
         v.setAttribute('aria-label', btn.getAttribute('data-label') || '');
-        if (!reduceMotion) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        if (!reduceMotion) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
         else v.addEventListener('loadedmetadata', function () { v.currentTime = 0.01; }, { once: true });
       });
     });
