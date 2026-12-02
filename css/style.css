@@ -234,3 +234,6 @@ a{color:inherit}a:hover{opacity:.85}
 .deal-wide { flex: 1 1 100% !important; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
 .deal-wide > .slot { flex: 1 1 440px; min-width: 0; }
 .deal-wide > div:last-child { flex: 1 1 380px; min-width: 0; }
+
+/* Bone Anatomy sits in the grid as a full-row card; keep its near-square video uncropped */
+.deal .slot[data-slot="anatomy"] { aspect-ratio: 1758 / 1226 !important; }
