@@ -170,7 +170,7 @@
 <div style="display: grid; grid-template-columns: 110px 1fr; gap: 5px 12px">
 <span style="opacity: 0.7">based_in</span><span>Salt Lake City, UT</span>
 <span style="opacity: 0.7">focus</span><span>Full-stack dev + UX</span>
-<span style="opacity: 0.7">builds_with</span><span>C#, Python/Django, Next.js, Java</span>
+<span style="opacity: 0.7">builds_with</span><span>C#, Java, Python, JS, C/C++, SQL</span>
 <span style="opacity: 0.7">designs_in</span><span>Figma, Photoshop</span>
 <span style="opacity: 0.7">speaks</span><span>English, Korean</span>
 <span style="opacity: 0.7">certified</span><a href="https://coursera.org/share/36597c7faf40bfe56f1c59421d7f790f" style="text-decoration: underline; text-underline-offset: 3px">Google UX Design ↗</a>
@@ -407,6 +407,30 @@
 </div>
 </article>
 <article class="deal" style="flex: 1 1 520px; min-width: 0; background-color: var(--card); border: 3px solid var(--deep); border-radius: 24px; padding: 18px; transform: rotate(-1deg); box-shadow: 7px 7px 0 var(--deep)">
+<div class="slot" data-slot="lms" data-src="lms-admin.mp4" data-fit="cover" data-alt="LMS as an administrator: adding a course to the CS department and a class offering for it" style="position: relative; overflow: hidden; height: 230px; border-radius: 14px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 13px"><span class="slot-label">[ LMS demo ]</span></div>
+<div class="compare compare-below" role="group" aria-label="Switch the LMS demo between roles" data-compare="lms">
+<button type="button" aria-pressed="true" data-video="lms-admin.mp4" data-label="LMS as an administrator: adding a course to the CS department and a class offering for it">Admin</button>
+<button type="button" aria-pressed="false" data-video="lms-professor.mp4" data-label="LMS as a professor: adding a weighted Midterm grade category and a new assignment in it">Professor</button>
+<button type="button" aria-pressed="false" data-video="lms-student.mp4" data-label="LMS as a student: browsing the course catalog and enrolling in a class">Student</button>
+</div>
+<div style="padding: 18px 8px 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+<h4 style="margin: 0; font-family: 'Bagel Fat One', sans-serif; font-weight: 400; font-size: 27px">Learning Management System</h4>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px">Apr 2026</span>
+</div>
+<p style="margin: 10px 0 16px; font-size: 16px; line-height: 1.55">A Canvas-style web app built as a team for my database class. Administrators manage departments, courses and classes; professors set weighted grade categories, post assignments and grade; students enroll, submit work and see their grades. It runs on a relational MySQL schema with foreign keys, LINQ and Entity Framework Core endpoints that send JSON to JavaScript views, and role-based sign-in through ASP.NET Core Identity.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">C#</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">ASP.NET Core MVC</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">EF Core</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">MySQL</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">LINQ</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Team project</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--deep); color: var(--card); border: 1.5px solid var(--deep)">Got some AI help</span>
+</div>
+</div>
+</article>
+<article class="deal" style="flex: 1 1 520px; min-width: 0; background-color: var(--card); border: 3px solid var(--deep); border-radius: 24px; padding: 18px; transform: rotate(1deg); box-shadow: 7px 7px 0 var(--deep)">
 <div class="slot" data-slot="snake" data-src="snake.mp4" data-fit="cover" data-alt="Multiplayer snake gameplay: two snakes moving around walls and power-ups" role="img" aria-label="Multiplayer snake gameplay preview" style="position: relative; height: 230px; border-radius: 14px; border: 3px solid var(--deep); overflow: hidden; background-color: var(--deep); background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px); background-size: 20px 20px; font-family: 'Press Start 2P', monospace">
 <div style="position: absolute; left: 14px; right: 14px; top: 12px; display: flex; justify-content: space-between; font-size: 10px; color: var(--paper)">
 <span style="color: var(--pop)">P1 0042</span><span style="color: var(--soft)">P2 0031</span><span>HI 0420</span>
@@ -446,7 +470,7 @@
 </div>
 </div>
 </article>
-<article class="deal" style="flex: 1 1 520px; min-width: 0; background-color: var(--card); border: 3px solid var(--deep); border-radius: 24px; padding: 18px; transform: rotate(1deg); box-shadow: 7px 7px 0 var(--deep)">
+<article class="deal" data-more style="flex: 1 1 520px; min-width: 0; background-color: var(--card); border: 3px solid var(--deep); border-radius: 24px; padding: 18px; transform: rotate(-1deg); box-shadow: 7px 7px 0 var(--deep)">
 <div class="slot" data-slot="spreadsheet" data-src="spreadsheet.mp4" data-fit="cover" data-alt="Spreadsheet app: typing values and a formula into cells, with counts updating" style="position: relative; overflow: hidden; height: 230px; border-radius: 14px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 13px"><span class="slot-label">[ formulas recalculating GIF ]</span></div>
 <div style="padding: 18px 8px 8px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
@@ -481,6 +505,25 @@
 </div>
 </article>
 <article class="deal" data-more style="flex: 1 1 520px; min-width: 0; background-color: var(--card); border: 3px solid var(--deep); border-radius: 24px; padding: 18px; transform: rotate(-1deg); box-shadow: 7px 7px 0 var(--deep)">
+<div class="slot" data-slot="insurance" data-src="insurance.webp" data-alt="Two charts from the analysis: a scatterplot of insurance charges against age, colored by sex, and a correlation matrix of age, BMI, children and charges" style="position: relative; overflow: hidden; height: 230px; border-radius: 14px; border: 2px dashed var(--deep); background-color: #fff; background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 13px"><span class="slot-label">[ analysis charts ]</span></div>
+<div style="padding: 18px 8px 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+<h4 style="margin: 0; font-family: 'Bagel Fat One', sans-serif; font-weight: 400; font-size: 27px">Insurance Cost Analysis</h4>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px">Dec 2024</span>
+</div>
+<p style="margin: 10px 0 16px; font-size: 16px; line-height: 1.55">A data wrangling project asking why men, on average, pay more for health insurance than women. I validated a 1,338-row public dataset with Pandas, explored it with boxplots, scatterplots and a correlation matrix, then ran a t-test and ANOVA and built a multiple linear regression (R² 0.75). The takeaway: smoking, BMI and age drive costs, and the gender gap mostly comes from those factors, not gender itself.</p>
+<p style="margin: -6px 0 16px; font-size: 15px"><a href="https://colab.research.google.com/drive/1ZqMxaTwNR3Z90unzJhgW9CMmZtYO17hp?usp=sharing" target="_blank" rel="noopener" style="color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px">Open the notebook ↗</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Python</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Pandas</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Seaborn</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Statistics</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--soft); border: 1.5px solid var(--deep)">Regression</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--deep); color: var(--card); border: 1.5px solid var(--deep)">Got some AI help</span>
+</div>
+</div>
+</article>
+<article class="deal" data-more style="flex: 1 1 520px; min-width: 0; background-color: var(--card); border: 3px solid var(--deep); border-radius: 24px; padding: 18px; transform: rotate(1deg); box-shadow: 7px 7px 0 var(--deep)">
 <div class="slot" data-slot="cms-page" data-src="cms-page.mp4" data-fit="cover" data-alt="Scrolling through a University of Utah profile page built in Modern Campus CMS: hero, class cards and contact hours" style="position: relative; overflow: hidden; height: 230px; border-radius: 14px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 13px"><span class="slot-label">[ CMS page scroll ]</span></div>
 <div style="padding: 18px 8px 8px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
@@ -646,6 +689,7 @@
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--pop); box-shadow: var(--key)">C++</span>
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--soft); box-shadow: var(--key)">C</span>
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--card); box-shadow: var(--key)">Processing</span>
+<span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--pop); box-shadow: var(--key)">SQL</span>
 </div>
 </div>
 <div style="flex: 1 1 260px">
@@ -653,6 +697,8 @@
 <div style="display: flex; flex-wrap: wrap; gap: 14px 10px; font-family: 'Space Mono', monospace; font-size: 15px; font-weight: 700">
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--soft); box-shadow: var(--key)">HTML/CSS</span>
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--card); box-shadow: var(--key)">Blazor</span>
+<span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--soft); box-shadow: var(--key)">ASP.NET Core</span>
+<span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--card); box-shadow: var(--key)">EF Core</span>
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--pop); box-shadow: var(--key)">Django</span>
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--card); box-shadow: var(--key)">Pandas</span>
 <span class="key" style="display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 54px; box-sizing: border-box; padding: 0 18px 4px; border-radius: 12px; border: 2.5px solid var(--deep); background-color: var(--soft); box-shadow: var(--key)">MySQL</span>

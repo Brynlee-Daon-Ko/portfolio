@@ -23,6 +23,8 @@ extension, update its `data-src` too, or the slot stays empty. `profile.webp` is
 - `dishbook` — DishBook card
 - `restaurant` — Restaurant Menu Design card (`restaurant.mp4`, a slow scroll through the two Figma pages rendered from the PDFs; `data-fit="cover"`)
 - `cms-page` — CMS Profile Page card (`cms-page.mp4`, a scroll down a headless-browser screenshot of the live page, since the page may be deleted; `data-fit="cover"`)
+- `insurance` — Insurance Cost Analysis card (`insurance.webp`, the Charges vs. Age scatterplot and correlation matrix taken from the analysis PDF, side by side on white)
+- `lms` — Learning Management System card: three role clips, `lms-admin.mp4` (loads first), `lms-professor.mp4` and `lms-student.mp4`, switched by the Admin / Professor / Student buttons under the video. Each is cropped to 9:4, sped up 1.25x and labeled by role; the student clip is trimmed after enrolling; `data-fit="cover"`
 
 Tip: keep videos small. Re-encode screen recordings to ~600px wide with no audio, e.g.
 `ffmpeg -i in.mov -an -vf scale=600:-2,fps=30 -c:v libx264 -crf 26 -preset slow -movflags +faststart out.mp4`

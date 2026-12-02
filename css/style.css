@@ -227,7 +227,8 @@ a{color:inherit}a:hover{opacity:.85}
 /* A card left alone on the last row keeps the two-column card width instead of stretching
    across the whole grid (two columns need ~1124px of viewport; below that every card is full width). */
 @media (min-width: 1124px) {
-  .proj-grid > .deal:not(.deal-wide):last-of-type:nth-of-type(odd) { flex: 0 1 calc(50% - 18px - 42px) !important; } /* 42px = card padding + border */
+  /* last card never stretches to full width: alone it stays half, paired its neighbour fills the rest; 42px = card padding + border */
+  .proj-grid > .deal:not(.deal-wide):last-child { flex: 0 1 calc(50% - 18px - 42px) !important; }
 }
 
 /* Wide project card (full row): video and text side by side, stacking on narrow screens */
@@ -273,3 +274,9 @@ a{color:inherit}a:hover{opacity:.85}
 }
 /* Tape strips sit on top of the photos */
 .pol-a > div:first-child, .pol-b > div:first-child { z-index: 5; }
+/* Role toggle under the LMS demo: sits below the video so it never covers the app's nav bar */
+.compare.compare-below { position: static; width: max-content; max-width: 100%; margin: 14px 0 0; box-shadow: 3px 3px 0 var(--soft); }
+@media (max-width: 560px) {
+  .compare.compare-below { margin: 14px auto 0; }
+  .compare.compare-below button { padding: 7px 11px; font-size: 12px; }
+}

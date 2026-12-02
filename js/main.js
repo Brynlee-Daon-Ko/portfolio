@@ -147,6 +147,7 @@
     var name = slot.getAttribute('data-slot');
     var src = slot.getAttribute('data-src');
     var ext = src ? src.split('.').pop().toLowerCase() : '';
+    if (src) name = src.slice(0, -(ext.length + 1)); // the file may be named differently from the slot
     if (src && VIDEO_EXTENSIONS.indexOf(ext) !== -1) tryVideos(slot, name, [ext]);
     else if (src && IMAGE_EXTENSIONS.indexOf(ext) !== -1) tryImages(slot, name, [ext]);
     else tryVideos(slot, name);
