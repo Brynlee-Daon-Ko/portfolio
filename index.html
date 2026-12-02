@@ -145,11 +145,18 @@
 </div>
 </div>
 <div style="flex: 1 1 480px; min-width: 0; padding: clamp(28px, 4.5vw, 42px) clamp(22px, 5vw, 48px); display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; justify-content: center">
-<figure style="margin: 0; position: relative; width: 210px; padding: 12px 12px 50px; background-color: var(--card); border: 2px solid var(--deep); transform: rotate(-5deg); box-shadow: 6px 6px 0 var(--deep)">
-<div style="position: absolute; top: -14px; left: 70px; width: 96px; height: 28px; background-color: var(--soft); opacity: 0.9; transform: rotate(4deg); border: 1px solid var(--deep)"></div>
-<div class="slot" data-slot="candid" data-src="candid.webp" data-alt="An iced matcha next to my laptop with Django code open in VS Code" style="position: relative; overflow: hidden; height: 170px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 12px"><span class="slot-label">[ candid photo ]</span></div>
-<figcaption style="position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-family: 'Nanum Pen Script', cursive; font-size: 28px">always with matcha</figcaption>
+<div class="pinboard" style="display: flex; width: 100%; gap: 40px; align-items: center; justify-content: center">
+<figure class="pol-a" style="flex: none; margin: 0; position: relative; width: 210px; padding: 12px 12px 50px; background-color: var(--card); border: 2px solid var(--deep); transform: rotate(-5deg); box-shadow: 6px 6px 0 var(--deep)">
+<div style="position: absolute; top: -14px; left: calc(50% - 48px); width: 96px; height: 28px; background-color: var(--soft); opacity: 0.9; transform: rotate(4deg); border: 1px solid var(--deep)"></div>
+<div class="slot" data-slot="campus" data-src="campus.webp" data-alt="Brynlee smiling outside on campus, with a glass campus building and trees behind her" style="position: relative; overflow: hidden; height: 170px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 12px"><span class="slot-label">[ candid photo ]</span></div>
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-family: 'Nanum Pen Script', cursive; font-size: 28px">me, on campus</figcaption>
 </figure>
+<figure class="pol-b" style="flex: none; margin: 0; position: relative; width: 160px; padding: 10px 10px 42px; background-color: var(--card); border: 2px solid var(--deep); transform: rotate(6deg); box-shadow: 5px 5px 0 var(--deep)">
+<div style="position: absolute; top: -12px; left: calc(50% - 36px); width: 72px; height: 24px; background-color: var(--pop); opacity: 0.9; transform: rotate(-7deg); border: 1px solid var(--deep)"></div>
+<div class="slot" data-slot="candid" data-src="candid.webp" data-alt="An iced matcha next to my laptop with Django code open in VS Code" style="position: relative; overflow: hidden; height: 128px; border: 2px dashed var(--deep); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 11px"><span class="slot-label">[ candid photo ]</span></div>
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; font-family: 'Nanum Pen Script', cursive; font-size: 22px; white-space: nowrap">always with matcha</figcaption>
+</figure>
+</div>
 <div style="flex: 1 1 280px; min-width: 0; background-color: var(--card); border: 2.5px solid var(--deep); border-radius: 10px; overflow: hidden; font-family: 'Space Mono', monospace; font-size: 13px; line-height: 1.5; box-shadow: 6px 6px 0 var(--deep)">
 <div style="display: flex; align-items: center; gap: 8px; padding: 8px 12px; background-color: var(--soft); border-bottom: 2.5px solid var(--deep)">
 <span style="width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--deep); background-color: var(--pop)"></span>
@@ -160,14 +167,15 @@
 </div>
 <div style="padding: 18px 22px 20px">
 <p style="margin: 0 0 12px; font-weight: 700; font-size: 14px">&gt; cat user_profile.json</p>
-<div style="display: grid; grid-template-columns: 110px 1fr; gap: 8px 12px">
+<div style="display: grid; grid-template-columns: 110px 1fr; gap: 5px 12px">
 <span style="opacity: 0.7">based_in</span><span>Salt Lake City, UT</span>
-<span style="opacity: 0.7">focus</span><span>Full-stack + frontend dev, UX</span>
-<span style="opacity: 0.7">builds_with</span><span>C#, Blazor, Python/Django, Java</span>
+<span style="opacity: 0.7">focus</span><span>Full-stack dev + UX</span>
+<span style="opacity: 0.7">builds_with</span><span>C#, Python/Django, Next.js, Java</span>
 <span style="opacity: 0.7">designs_in</span><span>Figma, Photoshop</span>
 <span style="opacity: 0.7">speaks</span><span>English, Korean</span>
 <span style="opacity: 0.7">certified</span><a href="https://coursera.org/share/36597c7faf40bfe56f1c59421d7f790f" style="text-decoration: underline; text-underline-offset: 3px">Google UX Design ↗</a>
-<span style="opacity: 0.7">currently</span><span>Co-founding MartyPop</span>
+<span style="opacity: 0.7">currently</span><span>Co-founding MartyPop @ SandBox</span>
+<span style="opacity: 0.7">latest_ship</span><a href="https://brynleedishbook.com" target="_blank" rel="noopener" aria-label="DishBook redesign, opens brynleedishbook.com in a new tab" style="text-decoration: underline; text-underline-offset: 3px">DishBook redesign ↗</a>
 <span style="opacity: 0.7">side_quest</span><span style="font-weight: 700">AI-powered building <span style="display: inline-block; padding: 1px 6px; margin-left: 4px; background-color: var(--spark); color: var(--on-spark); font-family: 'Press Start 2P', monospace; font-size: 8px; vertical-align: 2px">NEW</span></span>
 </div>
 <p style="margin: 14px 0 0; font-weight: 700">&gt; <span class="caret" style="display: inline-block; width: 9px; height: 16px; vertical-align: middle; background-color: var(--deep)"></span></p>

@@ -255,3 +255,19 @@ a{color:inherit}a:hover{opacity:.85}
 .compare button[aria-pressed="true"] { background-color: var(--soft); color: var(--deep); }
 .compare button:focus-visible { outline: 3px solid var(--spark); outline-offset: 2px; }
 @media (max-width: 560px) { .compare { position: static; width: max-content; margin: 14px auto 0; } }
+
+/* About: polaroid pinboard (two taped photos, centered as a pair) */
+/* Tablet, when the About panel stacks: small photo sits below and to the right, clear of the big one's caption */
+@media (min-width: 730px) and (max-width: 1213px) {
+  .pinboard { width: auto !important; flex-direction: column; align-items: flex-start !important; gap: 0 !important; }
+  .pol-b { margin: 18px 0 0 96px !important; }
+}
+@media (max-width: 560px) {
+  .pinboard { gap: 16px !important; }
+  .pol-a { width: 128px !important; padding: 9px 9px 38px !important; }
+  .pol-a .slot { height: 106px !important; }
+  .pol-a figcaption { font-size: 19px !important; bottom: 8px !important; }
+  .pol-b { width: 108px !important; padding: 8px 8px 32px !important; }
+  .pol-b .slot { height: 84px !important; }
+  .pol-b figcaption { font-size: 15px !important; bottom: 7px !important; }
+}

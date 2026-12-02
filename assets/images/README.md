@@ -10,7 +10,8 @@ extension, update its `data-src` too, or the slot stays empty. `profile.webp` is
 `<head>`, so keep that link in sync if the profile photo's name changes.
 
 - `profile` — Access Pass photo (hero)
-- `candid` — "always with matcha" polaroid (About; `candid.webp`, cropped from a phone photo with location data stripped)
+- `campus` — big "me, on campus" polaroid (About; `campus.webp`, cropped from a phone photo with location data stripped)
+- `candid` — small "always with matcha" polaroid next to it (About; `candid.webp`, same treatment)
 - `martypop` — MartyPop featured card (`martypop.mp4`, Brynlee's own screen recording, bottom strip cropped to hide the Next.js dev badge, and heavily blurred so text can't be read before launch)
 - `anatomy` — Bone Anatomy Study App card (`anatomy.mp4` in use)
 - `schedule-app` — Group Schedule Management App card (`schedule-app.mp4`, shown in a phone frame via `data-frame="phone"` on the slot)

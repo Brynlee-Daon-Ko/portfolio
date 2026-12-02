@@ -27,7 +27,8 @@ Any of these formats works: `.gif`, `.webp`, `.png`, `.jpg`, `.jpeg`.
 | File name (any of the formats) | Where it shows up |
 | --- | --- |
 | `profile` | the photo on the Access Pass in the hero |
-| `candid` | the taped polaroid in "Hey, I'm Brynlee" ("always with matcha", candid.webp) |
+| `campus` | the big taped polaroid in "Hey, I'm Brynlee" ("me, on campus", campus.webp) |
+| `candid` | the small taped polaroid next to it ("always with matcha", candid.webp) |
 | `martypop` | the MartyPop featured card |
 | `anatomy` | the Bone Anatomy Study App card |
 | `schedule-app` | the Group Schedule Management App card |
