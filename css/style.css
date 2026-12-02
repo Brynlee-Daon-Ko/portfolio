@@ -192,7 +192,7 @@ a{color:inherit}a:hover{opacity:.85}
 @media (prefers-reduced-motion: reduce){.fx *{animation:none !important}}
 .st-short{display:none}
 @media (max-width: 1100px){.st-full{display:none}.st-short{display:inline}}
-@media (max-width: 640px){.bar{flex-wrap:wrap !important}.rc{flex:1 1 100% !important;min-width:0}.topnav{column-gap:16px !important;justify-content:flex-end}}
+@media (max-width: 800px){.bar{flex-wrap:wrap !important}.rc{flex:1 1 100% !important;min-width:0}.topnav{column-gap:16px !important;justify-content:flex-end}}
 /* Small phones (iPhone SE and narrower): keep the nav + theme picker inside the bar */
 @media (max-width: 400px){.navwrap{padding:0 16px !important}.bar{padding-left:18px !important}.topnav{column-gap:12px !important}.th{padding-left:10px !important}}
 @media (max-width: 340px){.theme-btn{width:38px !important}.th-label{font-size:11px !important}.topnav{font-size:12px !important;column-gap:10px !important;letter-spacing:0.03em !important}}
@@ -237,3 +237,11 @@ a{color:inherit}a:hover{opacity:.85}
 
 /* Bone Anatomy sits in the grid as a full-row card; keep its near-square video uncropped */
 .deal .slot[data-slot="anatomy"] { aspect-ratio: 1758 / 1226 !important; }
+
+/* brynlee.exe typing logo */
+.exe-type{display:inline-block;overflow:hidden;white-space:nowrap;width:11ch;animation:exe-type 6.5s infinite}
+@keyframes exe-type{0%{width:0;animation-timing-function:steps(11,end)}28%{width:11ch;animation-timing-function:step-end}74%{width:11ch;animation-timing-function:steps(11,end)}86%{width:0;animation-timing-function:step-end}100%{width:0}}
+.exe-cur{animation:exe-cur 6.5s infinite step-end}
+@keyframes exe-cur{0%{opacity:1}34%{opacity:0}42%{opacity:1}50%{opacity:0}58%{opacity:1}66%{opacity:0}74%{opacity:1}89%{opacity:0}95%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.exe-type,.exe-cur{animation:none}}
+@media (max-width: 460px){.lg{flex-wrap:wrap !important;row-gap:12px !important}}
