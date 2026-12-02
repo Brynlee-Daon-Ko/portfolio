@@ -4,6 +4,11 @@ Drop files here and they appear on the site automatically.
 Name them exactly as below; any of `.mp4` `.webm` `.gif` `.webp` `.png` `.jpg` `.jpeg` works.
 Videos play muted on a loop while on screen, and the slot takes the video's shape.
 
+Speed tip: once a file is in, add `data-src="name.ext"` to its slot in index.html (e.g. `data-src="snake.mp4"`).
+The page then loads that exact file instead of trying each extension in turn. If you change a file's
+extension, update its `data-src` too, or the slot stays empty. `profile.webp` is also preloaded in the
+`<head>`, so keep that link in sync if the profile photo's name changes.
+
 - `profile` — Access Pass photo (hero)
 - `candid` — "me, mid-debug" polaroid (About)
 - `martypop` — MartyPop featured card (`martypop.mp4`, Brynlee's own screen recording, bottom strip cropped to hide the Next.js dev badge, and heavily blurred so text can't be read before launch)

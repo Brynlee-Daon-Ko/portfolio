@@ -80,10 +80,11 @@
       }, { threshold: 0.25 })
     : null;
 
-  function tryImages(slot, name) {
+  function tryImages(slot, name, exts) {
+    exts = exts || IMAGE_EXTENSIONS;
     var i = 0;
     (function tryNext() {
-      if (i >= IMAGE_EXTENSIONS.length) return;
+      if (i >= exts.length) return;
       var img = new Image();
       img.alt = slot.getAttribute('data-alt') || '';
       img.decoding = 'async';
@@ -92,14 +93,15 @@
         slot.classList.add('has-img');
       };
       img.onerror = function () { i += 1; tryNext(); };
-      img.src = 'assets/images/' + name + '.' + IMAGE_EXTENSIONS[i];
+      img.src = 'assets/images/' + name + '.' + exts[i];
     })();
   }
 
-  function tryVideos(slot, name) {
+  function tryVideos(slot, name, exts) {
+    exts = exts || VIDEO_EXTENSIONS;
     var i = 0;
     (function tryNext() {
-      if (i >= VIDEO_EXTENSIONS.length) { tryImages(slot, name); return; }
+      if (i >= exts.length) { if (exts === VIDEO_EXTENSIONS) tryImages(slot, name); return; }
       var v = document.createElement('video');
       v.muted = true;
       v.loop = true;
@@ -130,12 +132,19 @@
         if (videoObserver) videoObserver.observe(v);
       };
       v.onerror = function () { i += 1; tryNext(); };
-      v.src = 'assets/images/' + name + '.' + VIDEO_EXTENSIONS[i];
+      v.src = 'assets/images/' + name + '.' + exts[i];
     })();
   }
 
+  // data-src="name.ext" names the exact file, so it loads straight away with no guessing.
+  // Slots without it fall back to trying each extension in turn.
   document.querySelectorAll('.slot[data-slot]').forEach(function (slot) {
-    tryVideos(slot, slot.getAttribute('data-slot'));
+    var name = slot.getAttribute('data-slot');
+    var src = slot.getAttribute('data-src');
+    var ext = src ? src.split('.').pop().toLowerCase() : '';
+    if (src && VIDEO_EXTENSIONS.indexOf(ext) !== -1) tryVideos(slot, name, [ext]);
+    else if (src && IMAGE_EXTENSIONS.indexOf(ext) !== -1) tryImages(slot, name, [ext]);
+    else tryVideos(slot, name);
   });
 
   /* ---------- "Show more projects" ----------
