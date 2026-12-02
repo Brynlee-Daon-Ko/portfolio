@@ -147,6 +147,25 @@
     else tryVideos(slot, name);
   });
 
+  /* ---------- Before / After toggle ----------
+     Buttons in .compare[data-compare="slot-name"] swap that slot's video file. */
+  document.querySelectorAll('.compare[data-compare]').forEach(function (group) {
+    var slot = document.querySelector('.slot[data-slot="' + group.getAttribute('data-compare') + '"]');
+    var buttons = group.querySelectorAll('button[data-video]');
+    if (!slot) return;
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var v = slot.querySelector('video');
+        if (!v || btn.getAttribute('aria-pressed') === 'true') return;
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+        v.src = 'assets/images/' + btn.getAttribute('data-video');
+        v.setAttribute('aria-label', btn.getAttribute('data-label') || '');
+        if (!reduceMotion) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.addEventListener('loadedmetadata', function () { v.currentTime = 0.01; }, { once: true });
+      });
+    });
+  });
+
   /* ---------- "Show more projects" ----------
      Cards marked data-more stay visible without JavaScript; with it, they start hidden
      and the button below the grid toggles them. */

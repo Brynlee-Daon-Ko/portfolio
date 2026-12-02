@@ -349,16 +349,16 @@
 </div>
 </article>
 
-<!-- Featured 2: DishBook (redesign in progress; add assets/images/dishbook.mp4 and data-src when ready) -->
+<!-- Featured 2: DishBook (Before/After toggle swaps dishbook-before.mp4 and dishbook.mp4; js/main.js) -->
 <article style="display: flex; flex-wrap: wrap-reverse; gap: 36px; align-items: center; margin-top: 48px; padding: 32px; border-radius: 28px; background-color: var(--pop); border: 3px solid var(--deep); box-shadow: 10px 10px 0 var(--deep)">
 <div style="flex: 1 1 420px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
 <span style="padding: 6px 14px; border-radius: 999px; background-color: var(--deep); color: var(--paper); font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">FULL-STACK WEB APP</span>
-<span style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; background-color: var(--spark); color: var(--on-spark); border: 1.5px solid var(--deep); font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background-color: currentColor"></span>REDESIGN IN PROGRESS</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; background-color: var(--spark); color: var(--on-spark); border: 1.5px solid var(--deep); font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700"><span aria-hidden="true">✶</span>REDESIGNED</span>
 <span style="font-family: 'Space Mono', monospace; font-size: 13px">Dec 2026</span>
 </div>
 <h4 style="margin: 18px 0 14px; font-family: 'Bagel Fat One', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 44px); line-height: 1">DishBook</h4>
-<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.6">A recipe-sharing web app I first built for a class (Apr 2026), now on its own domain. Visitors can browse featured recipes, search every recipe, and open one to follow its steps with the ingredients totalled across all of them. Signed-in users can edit times, steps and ingredients with validation, and each user has a profile page. It runs on Django with server-rendered templates and function-based views, five linked data models (Recipe, Step, Ingredient, Tag and Profile) in SQLite, and one hand-written stylesheet. I&#39;m now redesigning it from the ground up with a fresh look and a smoother flow.</p>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.6">A recipe-sharing web app I first built for a class (Apr 2026), now on its own domain. That class was all about the development side, so the original design was static and basic. I redesigned the whole site into a warm, editorial cookbook with real food photos, and added sign-up so it works like a real production website. Visitors can browse featured recipes, search by keyword or tag, and follow each recipe&#39;s steps with the ingredients totalled across all of them; signed-in users can edit recipes with validation. Under the hood it&#39;s Django with server-rendered templates, five linked data models (Recipe, Step, Ingredient, Tag and Profile) in SQLite, and hand-written CSS.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">Python</span>
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">Django</span>
@@ -366,12 +366,18 @@
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">HTML</span>
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">CSS</span>
 <span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">Data modeling</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">User auth</span>
+<span style="padding: 6px 12px; border-radius: 999px; background-color: var(--card); border: 1.5px solid var(--deep)">UI redesign</span>
 </div>
-<a href="https://brynleedishbook.com" target="_blank" rel="noopener" class="press" aria-label="Try the current version of DishBook at brynleedishbook.com (opens in a new tab)" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding: 12px 20px; border-radius: 14px; background-color: var(--deep); color: var(--paper); border: 2.5px solid var(--deep); box-shadow: 0 5px 0 var(--card); font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700; text-decoration: none">Try the current version ↗</a>
+<a href="https://brynleedishbook.com" target="_blank" rel="noopener" class="press" aria-label="Try the new DishBook at brynleedishbook.com (opens in a new tab)" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding: 12px 20px; border-radius: 14px; background-color: var(--deep); color: var(--paper); border: 2.5px solid var(--deep); box-shadow: 0 5px 0 var(--card); font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700; text-decoration: none">Try the new DishBook ↗</a>
 </div>
 <div style="flex: 1 1 460px; min-width: 0; position: relative">
-<div class="slot" data-slot="dishbook" data-alt="DishBook website demo" style="position: relative; overflow: hidden; height: 290px; border-radius: 18px; border: 2px dashed var(--deep); background-color: var(--card); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 14px"><span class="slot-label">[ DishBook demo ]</span></div>
-<div style="position: absolute; right: -14px; top: -22px; padding: 10px 16px; background-color: var(--soft); border: 2px solid var(--deep); transform: rotate(6deg); font-family: 'Nanum Pen Script', cursive; font-size: 30px; line-height: 1; box-shadow: 3px 3px 0 var(--deep)">new look soon!</div>
+<div class="slot" data-slot="dishbook" data-src="dishbook.mp4" data-alt="DishBook redesign walkthrough: the new home page, the Avocado Toast recipe and the new sign-up page" style="position: relative; overflow: hidden; height: 290px; border-radius: 18px; border: 2px dashed var(--deep); background-color: var(--card); background-image: var(--hatch); display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 14px"><span class="slot-label">[ DishBook demo ]</span></div>
+<div class="compare" role="group" aria-label="Compare DishBook designs" data-compare="dishbook">
+<button type="button" aria-pressed="false" data-video="dishbook-before.mp4" data-label="Original class version of DishBook: plain home page and Avocado Toast recipe">Before</button>
+<button type="button" aria-pressed="true" data-video="dishbook.mp4" data-label="DishBook redesign walkthrough: the new home page, the Avocado Toast recipe and the new sign-up page">After</button>
+</div>
+<div style="position: absolute; right: -14px; top: -22px; padding: 10px 16px; background-color: var(--soft); border: 2px solid var(--deep); transform: rotate(6deg); font-family: 'Nanum Pen Script', cursive; font-size: 30px; line-height: 1; box-shadow: 3px 3px 0 var(--deep)">glow-up ✶</div>
 </div>
 </article>
 
