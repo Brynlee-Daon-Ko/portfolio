@@ -222,12 +222,13 @@
   var moreBtn = document.querySelector('.more-btn');
   if (grid && moreBtn) {
     var extra = grid.querySelectorAll('[data-more]');
+    var extraCards = grid.querySelectorAll('.deal[data-more]').length; // the bonus note isn't a project
     var moreLabel = moreBtn.querySelector('.more-label');
     var setOpen = function (open) {
       extra.forEach(function (card) { card.hidden = !open; });
       moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
       moreBtn.classList.toggle('open', open);
-      moreLabel.textContent = open ? 'Show fewer projects' : 'Show more projects (' + extra.length + ')';
+      moreLabel.textContent = open ? 'Show fewer projects' : 'Show more projects (' + extraCards + ')';
     };
     if (extra.length) {
       setOpen(false);

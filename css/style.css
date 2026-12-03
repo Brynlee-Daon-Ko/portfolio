@@ -191,7 +191,7 @@ a{color:inherit}a:hover{opacity:.85}
 }
 @media (prefers-reduced-motion: reduce){.fx *{animation:none !important}}
 .st-short{display:none}
-@media (max-width: 1100px){.st-full{display:none}.st-short{display:inline}}
+@media (max-width: 1439px){.st-full{display:none}.st-short{display:inline}}
 @media (max-width: 800px){.bar{flex-wrap:wrap !important}.rc{flex:1 1 100% !important;min-width:0}.topnav{column-gap:16px !important;justify-content:flex-end}}
 /* Small phones (iPhone SE and narrower): keep the nav + theme picker inside the bar */
 @media (max-width: 400px){.navwrap{padding:0 16px !important}.bar{padding-left:18px !important}.topnav{column-gap:12px !important}.th{padding-left:10px !important}}
@@ -284,3 +284,7 @@ a{color:inherit}a:hover{opacity:.85}
 /* Keep a slot's video layers (z-index used while a toggle crossfades) inside the slot,
    so stickers drawn over the slot's corner, like DishBook's glow-up, always stay on top */
 .slot { isolation: isolate; }
+/* Five nav links: shrink them a little on phones so they stay on one row */
+@media (min-width: 1160px) and (max-width: 1279px){.topnav{column-gap:16px !important}}
+@media (max-width: 480px){.topnav{font-size:11px !important;column-gap:10px !important;letter-spacing:0.03em !important}}
+@media (max-width: 360px){.topnav{font-size:10.5px !important;column-gap:7px !important;letter-spacing:0 !important}}
