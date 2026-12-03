@@ -153,21 +153,64 @@
     else tryVideos(slot, name);
   });
 
-  /* ---------- Before / After toggle ----------
-     Buttons in .compare[data-compare="slot-name"] swap that slot's video file. */
+  /* ---------- Video toggles (DishBook Before/After, LMS roles) ----------
+     Buttons in .compare[data-compare="slot-name"] switch that slot's video. Swapping the src
+     of the playing video flashes an empty frame while the new file loads, so instead a second
+     video loads underneath and fades in over the old one once its first frame is ready. The
+     other clips are fetched in the background as soon as the card is on screen. */
   document.querySelectorAll('.compare[data-compare]').forEach(function (group) {
     var slot = document.querySelector('.slot[data-slot="' + group.getAttribute('data-compare') + '"]');
     var buttons = group.querySelectorAll('button[data-video]');
     if (!slot) return;
+    var pending = null;
+
+    function warmUp() {
+      buttons.forEach(function (b) {
+        if (b.getAttribute('aria-pressed') === 'true') return;
+        var pre = document.createElement('video');
+        pre.muted = true; pre.preload = 'auto';
+        pre.src = 'assets/images/' + b.getAttribute('data-video');
+        pre.load();
+      });
+    }
+    if ('IntersectionObserver' in window) {
+      var warm = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { warm.disconnect(); warmUp(); }
+      }, { rootMargin: '400px 0px' });
+      warm.observe(slot);
+    } else warmUp();
+
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var v = slot.querySelector('video');
-        if (!v || btn.getAttribute('aria-pressed') === 'true') return;
+        var old = slot.querySelector('video:not(.leaving)');
+        if (!old || btn.getAttribute('aria-pressed') === 'true') return;
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-        v.src = 'assets/images/' + btn.getAttribute('data-video');
+        if (pending) { pending.remove(); pending = null; } // a newer click wins
+
+        var v = old.cloneNode(false); // keeps muted / playsinline / loop / controls attributes
+        v.muted = true; v.defaultMuted = true; v.playsInline = true; v.loop = true;
         v.setAttribute('aria-label', btn.getAttribute('data-label') || '');
-        if (!reduceMotion) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
-        else v.addEventListener('loadedmetadata', function () { v.currentTime = 0.01; }, { once: true });
+        v.style.opacity = '0';
+        v.style.transition = reduceMotion ? 'none' : 'opacity 0.35s ease';
+        v.style.zIndex = '2';
+        v.preload = 'auto';
+        pending = v;
+        v.addEventListener('loadeddata', function () {
+          if (pending !== v) return;
+          pending = null;
+          if (reduceMotion) v.currentTime = 0.01;
+          else { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+          requestAnimationFrame(function () { v.style.opacity = '1'; });
+          old.classList.add('leaving');
+          setTimeout(function () {
+            if (videoObserver) videoObserver.unobserve(old);
+            old.pause(); old.remove();
+            v.style.zIndex = '';
+          }, reduceMotion ? 0 : 380);
+          if (videoObserver) videoObserver.observe(v);
+        }, { once: true });
+        v.src = 'assets/images/' + btn.getAttribute('data-video');
+        slot.appendChild(v);
       });
     });
   });

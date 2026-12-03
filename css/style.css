@@ -280,3 +280,7 @@ a{color:inherit}a:hover{opacity:.85}
   .compare.compare-below { margin: 14px auto 0; }
   .compare.compare-below button { padding: 7px 11px; font-size: 12px; }
 }
+.deal-wide > .wide-media { flex: 1 1 440px; min-width: 0; }
+/* Keep a slot's video layers (z-index used while a toggle crossfades) inside the slot,
+   so stickers drawn over the slot's corner, like DishBook's glow-up, always stay on top */
+.slot { isolation: isolate; }
