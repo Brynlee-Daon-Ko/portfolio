@@ -1,9 +1,10 @@
 # Brynlee Ko: portfolio
 
 My personal portfolio: software engineering + UX, with a scrapbook-meets-arcade look.
-*I design it, then I build it.*
+*I research, design, then I build it.*
 
-**Live site:** https://brynleeko.dev
+**Live site:** https://brynlee-daon-ko.github.io/portfolio/
+**New site soon:** https://brynleeko.dev
 
 ## What's in here
 
