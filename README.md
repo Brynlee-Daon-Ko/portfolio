@@ -3,7 +3,7 @@
 My personal portfolio: software engineering + UX, with a scrapbook-meets-arcade look.
 *I design it, then I build it.*
 
-**Live site:** https://brynleeko.com
+**Live site:** https://brynleeko.dev
 
 ## What's in here
 
@@ -132,24 +132,31 @@ playback on the deployed site.
 
 ## Deploy
 
-The repository stays **private**, so the commit history is not public; only the built site is.
-There is no build step: the host just serves the repository root as-is.
+The site is served by **GitHub Pages** straight from this public repository: no build step,
+the repository root is the site.
 
-GitHub Pages only serves private repositories on paid GitHub plans, so the site is deployed
-with a static host that can read a private repo (Cloudflare Pages, Netlify or Vercel all work
-on their free plans):
+- Settings → Pages → Build and deployment → *Deploy from a branch* → `main` / `/ (root)`.
+- Every push to `main` updates the live site within a minute or two.
+- `.nojekyll` tells GitHub Pages to serve the files as-is.
 
-1. Connect the host to this GitHub repository and allow access to it.
-2. Settings: branch `main`, **no build command**, output / publish directory `/` (the root).
-3. Add the custom domain in the host's dashboard and follow its DNS instructions at the
-   domain registrar. HTTPS is issued automatically.
-4. Every push to `main` redeploys the live site within a minute or two.
+The repository is public on purpose. It holds only HTML, CSS, JavaScript, fonts and media, with
+no passwords, keys or databases, and the same code is visible through the browser's
+*View source* anyway. Keeping it public also lets anyone see how the site was built.
 
-Switching over from GitHub Pages:
+### Custom domain
 
-- Set up and check the new host first, then make the repo private
-  (Settings → General → Danger Zone → Change visibility) and turn off GitHub Pages.
-- `.nojekyll` only matters for GitHub Pages; it is harmless anywhere else.
+1. Settings → Pages → *Custom domain*: enter `brynleeko.dev` and save. GitHub adds a `CNAME`
+   file to the repo; keep it.
+2. At the domain registrar, add these DNS records:
+   - `A` records for `@` pointing to `185.199.108.153`, `185.199.109.153`,
+     `185.199.110.153` and `185.199.111.153`
+   - a `CNAME` record for `www` pointing to `brynlee-daon-ko.github.io`
+3. Once the DNS check passes (minutes to a few hours), tick *Enforce HTTPS*.
+
+`.dev` domains only work over HTTPS (browsers enforce it), so the site shows up at
+`https://brynleeko.dev` once GitHub has issued the certificate, usually shortly after the DNS check.
+
+The old address, https://brynlee-daon-ko.github.io/portfolio/, then redirects to the new domain.
 
 ## Credits
 
