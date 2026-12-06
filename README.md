@@ -3,8 +3,7 @@
 My personal portfolio: software engineering + UX, with a scrapbook-meets-arcade look.
 *I research, design, then I build it.*
 
-**Live site:** https://brynlee-daon-ko.github.io/portfolio/
-**New site soon:** https://brynleeko.dev
+**Live site:** https://brynleeko.dev
 
 ## What's in here
 
