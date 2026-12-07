@@ -288,3 +288,7 @@ a{color:inherit}a:hover{opacity:.85}
 @media (min-width: 1160px) and (max-width: 1279px){.topnav{column-gap:16px !important}}
 @media (max-width: 480px){.topnav{font-size:11px !important;column-gap:10px !important;letter-spacing:0.03em !important}}
 @media (max-width: 360px){.topnav{font-size:10.5px !important;column-gap:7px !important;letter-spacing:0 !important}}
+/* Key phrases in project descriptions: a highlighter stroke in the theme's soft color,
+   so they follow every palette. On the dark MartyPop panel the text turns soft instead. */
+.hl { font-weight: 700; background-image: linear-gradient(transparent 58%, var(--soft) 58%, var(--soft) 92%, transparent 92%); padding: 0 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.hl.hl-dark { background-image: none; padding: 0; color: var(--soft); }
