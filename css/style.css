@@ -292,3 +292,6 @@ a{color:inherit}a:hover{opacity:.85}
    so they follow every palette. On the dark MartyPop panel the text turns soft instead. */
 .hl { font-weight: 700; background-image: linear-gradient(transparent 58%, var(--soft) 58%, var(--soft) 92%, transparent 92%); padding: 0 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .hl.hl-dark { background-image: none; padding: 0; color: var(--soft); }
+/* Phones: the left contact sparkle sits a bit smaller and closer to the corner so its little
+   yellow star clears the "a" of "and that's the tour!" */
+@media (max-width: 640px) { .cs-l { width: clamp(48px, 14vw, 64px) !important; height: clamp(48px, 14vw, 64px) !important; left: 6px !important; top: 10px !important; } }
