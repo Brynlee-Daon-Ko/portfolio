@@ -57,12 +57,12 @@ html[data-theme="sakura-cafe"] {
   --dots: radial-gradient(rgba(var(--deep-rgb), 0.12) 1.6px, transparent 1.8px);
   --key: inset 0 -5px 0 rgba(var(--deep-rgb), 0.14), 0 6px 0 var(--deep);
   --extrude:
-    -3px 0 0 var(--deep), 3px 0 0 var(--deep), 0 -3px 0 var(--deep), 0 3px 0 var(--deep),
-    -2px -2px 0 var(--deep), 2px -2px 0 var(--deep), -2px 2px 0 var(--deep), 2px 2px 0 var(--deep),
-    0.6px 1px 0 var(--deep), 1.2px 2px 0 var(--deep), 1.8px 3px 0 var(--deep), 2.4px 4px 0 var(--deep),
-    3.0px 5px 0 var(--deep), 3.6px 6px 0 var(--deep), 4.2px 7px 0 var(--deep), 4.8px 8px 0 var(--deep),
-    5.4px 9px 0 var(--deep), 6.0px 10px 0 var(--deep), 6.6px 11px 0 var(--deep), 7.2px 12px 0 var(--deep),
-    10px 22px 26px rgba(var(--deep-rgb), 0.30);
+    -0.024em 0 0 var(--deep), 0.024em 0 0 var(--deep), 0 -0.024em 0 var(--deep), 0 0.024em 0 var(--deep),
+    -0.016em -0.016em 0 var(--deep), 0.016em -0.016em 0 var(--deep), -0.016em 0.016em 0 var(--deep), 0.016em 0.016em 0 var(--deep),
+    0.005em 0.008em 0 var(--deep), 0.01em 0.016em 0 var(--deep), 0.015em 0.024em 0 var(--deep), 0.02em 0.033em 0 var(--deep),
+    0.024em 0.041em 0 var(--deep), 0.029em 0.049em 0 var(--deep), 0.034em 0.057em 0 var(--deep), 0.039em 0.065em 0 var(--deep),
+    0.044em 0.073em 0 var(--deep), 0.049em 0.081em 0 var(--deep), 0.054em 0.09em 0 var(--deep), 0.059em 0.098em 0 var(--deep),
+    0.081em 0.179em 0.212em rgba(var(--deep-rgb), 0.30);
 }
 
 /* ---------- Base ---------- */
@@ -125,7 +125,7 @@ a{color:inherit}a:hover{opacity:.85}
 .press:hover{transform:translateY(-2px)}
 .press:active{transform:translateY(5px) !important;box-shadow:0 1px 0 currentColor !important}
 .ltr{transition:transform .18s cubic-bezier(.3,1.8,.5,1)}
-.ltr:hover{transform:translateY(-22px) rotate(0deg) scale(1.08) !important}
+.ltr:hover{transform:translateY(-0.179em) rotate(0deg) scale(1.08) !important}
 .chip{transition:transform .18s cubic-bezier(.3,1.7,.5,1), box-shadow .18s ease}
 .chip:hover{transform:translateY(-4px) rotate(-2deg);box-shadow:0 9px 0 rgba(0,0,0,.35) !important;opacity:1}
 .chip:nth-child(even):hover{transform:translateY(-4px) rotate(2deg)}
@@ -161,9 +161,9 @@ a{color:inherit}a:hover{opacity:.85}
 .fx .ltr{animation:scatterA linear both;animation-timeline:scroll(root);animation-range:0 75vh}
 .fx .ltr:nth-child(even){animation-name:scatterB}
 .fx .ltr:nth-child(3n){animation-name:scatterC}
-@keyframes scatterA{to{translate:0 -70px;rotate:-14deg}}
-@keyframes scatterB{to{translate:0 -120px;rotate:12deg}}
-@keyframes scatterC{to{translate:0 -95px;rotate:22deg}}
+@keyframes scatterA{to{translate:0 -0.57em;rotate:-14deg}}
+@keyframes scatterB{to{translate:0 -0.977em;rotate:12deg}}
+@keyframes scatterC{to{translate:0 -0.773em;rotate:22deg}}
 .fx .sway{animation:sway linear both;animation-timeline:scroll(root);animation-range:0 90vh}
 @keyframes sway{0%{rotate:0deg}30%{rotate:-7deg}60%{rotate:4deg}100%{rotate:-2deg}}
 .fx .marq{animation:marq linear both;animation-timeline:view()}
